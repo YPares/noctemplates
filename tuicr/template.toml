@@ -1,0 +1,16 @@
+[catalog.tuicr]
+name = "tuicr"
+category = "terminal"
+
+# Write the syntax theme before the main entry's hook checks that both files exist.
+[templates.tuicr-syntax]
+input_path = "tuicr.tmTheme"
+output_path = "$XDG_CONFIG_HOME/tuicr/themes/noctalia.tmTheme"
+index = 0
+
+[templates.tuicr]
+input_path = "tuicr.toml"
+output_path = "$XDG_CONFIG_HOME/tuicr/themes/noctalia.toml"
+post_hook = "bash '{{ config_dir }}/apply.sh'"
+undo_hook = "bash '{{ config_dir }}/undo.sh'"
+index = 1
