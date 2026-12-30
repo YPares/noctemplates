@@ -1,0 +1,63 @@
+/* @name: Noctalia */
+
+html[data-theme="light"] {
+  color-scheme: light;
+  --bg: {{colors.surface.light.hex}};
+  --bg-elevated: {{colors.surface_container_low.light.hex}};
+  --bg-toolbar: {{colors.surface_container.light.hex}};
+  --bg-hover: {{colors.surface_container_high.light.hex}};
+  --bg-active: {{colors.primary.light.rgba | set_alpha 0.15}};
+  --text: {{colors.on_surface.light.hex}};
+  --text-muted: {{colors.on_surface_variant.light.hex}};
+  --border: {{colors.outline_variant.light.hex}};
+  --border-muted: {{colors.surface_container.light.hex}};
+  --accent: {{colors.primary.light.hex}};
+  --accent-fg: {{colors.on_primary.light.hex}};
+  --code-bg: {{colors.surface_container_low.light.hex}};
+  --inline-code-bg: {{colors.surface_container_highest.light.rgba | set_alpha 0.6}};
+  --quote-border: {{colors.outline_variant.light.hex}};
+  --table-alt: {{colors.surface_container_low.light.hex}};
+  --shadow: 0 8px 24px {{colors.shadow.light.rgba | set_alpha 0.2}};
+  --find-bg: {{colors.tertiary_container.light.rgba | set_alpha 0.6}};
+  --find-active-bg: {{colors.tertiary.light.hex}};
+  --find-active-fg: {{colors.on_tertiary.light.hex}};
+  --alert-note: {{colors.primary.light.hex}};
+  --alert-tip: {{colors.secondary.light.hex}};
+  --alert-important: {{colors.tertiary.light.hex}};
+  --alert-warning: {{colors.tertiary.light.hex}};
+  --alert-caution: {{colors.error.light.hex}};
+  --scrollbar-track: {{colors.surface.light.hex}};
+  --scrollbar-thumb: {{colors.outline_variant.light.hex}};
+  --scrollbar-thumb-hover: {{colors.outline.light.hex}};
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: {{colors.surface.dark.hex}};
+  --bg-elevated: {{colors.surface_container_low.dark.hex}};
+  --bg-toolbar: {{colors.surface_container.dark.hex}};
+  --bg-hover: {{colors.surface_container_high.dark.hex}};
+  --bg-active: {{colors.primary.dark.rgba | set_alpha 0.22}};
+  --text: {{colors.on_surface.dark.hex}};
+  --text-muted: {{colors.on_surface_variant.dark.hex}};
+  --border: {{colors.outline_variant.dark.hex}};
+  --border-muted: {{colors.surface_container.dark.hex}};
+  --accent: {{colors.primary.dark.hex}};
+  --accent-fg: {{colors.on_primary.dark.hex}};
+  --code-bg: {{colors.surface_container_low.dark.hex}};
+  --inline-code-bg: {{colors.surface_container_highest.dark.rgba | set_alpha 0.6}};
+  --quote-border: {{colors.outline_variant.dark.hex}};
+  --table-alt: {{colors.surface_container_low.dark.hex}};
+  --shadow: 0 8px 28px {{colors.shadow.dark.rgba | set_alpha 0.75}};
+  --find-bg: {{colors.tertiary_container.dark.rgba | set_alpha 0.35}};
+  --find-active-bg: {{colors.tertiary.dark.hex}};
+  --find-active-fg: {{colors.on_tertiary.dark.hex}};
+  --alert-note: {{colors.primary.dark.hex}};
+  --alert-tip: {{colors.secondary.dark.hex}};
+  --alert-important: {{colors.tertiary.dark.hex}};
+  --alert-warning: {{colors.tertiary.dark.hex}};
+  --alert-caution: {{colors.error.dark.hex}};
+  --scrollbar-track: {{colors.surface.dark.hex}};
+  --scrollbar-thumb: {{colors.outline_variant.dark.hex}};
+  --scrollbar-thumb-hover: {{colors.outline.dark.hex}};
+}
